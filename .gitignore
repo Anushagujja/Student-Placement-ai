@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+instance/
+backend/app.log
+backend/ml/synthetic_student_data.csv
+
+# Frontend
+frontend/node_modules/
